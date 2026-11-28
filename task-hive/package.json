@@ -1,0 +1,13 @@
+{
+  "name": "task-hive-team-management",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node --check app.js && node --check server.cjs",
+    "build": "node build.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
